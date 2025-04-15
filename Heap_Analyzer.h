@@ -5,5 +5,11 @@
 #ifndef HEAP_ANALYZER_H
 #define HEAP_ANALYZER_H
 
-#endif //HEAP_ANALYZER_H
-//header file
+#include <vector>
+
+class HeapAnalyzer {
+public:
+    static int getMostCommonLength(const std::vector<int>& lengths);
+};
+
+#endif // HEAP_ANALYZER_H
