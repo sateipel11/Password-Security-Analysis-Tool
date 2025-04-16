@@ -2,16 +2,12 @@
 // Created by allietiv on 4/15/2025.
 //
 
-#ifndef PASSWORD_PROCESSOR_H
-#define PASSWORD_PROCESSOR_H
-
+#pragma once
 #include <vector>
-#include <string>
+using namespace std;
 
 class PasswordProcessor {
 public:
-    static std::vector<int> getPasswordLengths(const std::string& filename);
+    static std::vector<int> getPasswordLengths(const string& filename);
 };
-
-#endif
 
