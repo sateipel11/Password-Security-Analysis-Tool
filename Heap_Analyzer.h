@@ -1,9 +1,6 @@
-//
-// Created by allietiv on 4/15/2025.
-//
+#include <vector>
 
-#ifndef HEAP_ANALYZER_H
-#define HEAP_ANALYZER_H
-
-#endif //HEAP_ANALYZER_H
-//header file
+class HeapAnalyzer {
+public:
+    static int getMostCommonLength(const std::vector<int>& lengths);
+};
