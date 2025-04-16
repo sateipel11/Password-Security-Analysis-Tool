@@ -1,7 +1,9 @@
-#include <vector>
+//
+// Created by allietiv on 4/15/2025.
+//
 
-class HashMapAnalyzer {
-public:
-    static int getMostCommonLength(const std::vector<int>& lengths);
-};
+#ifndef HASHMAP_ANALYZER_H
+#define HASHMAP_ANALYZER_H
 
+#endif //HASHMAP_ANALYZER_H
+//header file

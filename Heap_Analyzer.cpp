@@ -1,27 +1,32 @@
-#include "HashMap_Analyzer.h"
+//
+// Created by allietiv on 4/15/2025.
+//
+
+#include "Heap_Analyzer.h"
+#include <iostream>
 #include <unordered_map>
-using namespace std;
+#include <queue>
 
-int HashMapAnalyzer::getMostCommonLength(const vector<int>& lengths) {
 
-    //creating a hash table to count frequency; increases count for each element in the length's vector
-    unordered_map<int, int> frequency;
-    for (int lenth : lengths) {
-        frequency[lenth]++;
+int HeapAnalyzer::getMostCommonLength(const std::vector<int>& lengths) {
+    if (lengths.empty()) {
+        std::cerr << "Error: Password lengths vector is empty.\n";
+        return -1; // or throw, depending on your design
     }
-    //variables to keep track of the length that has the highest frequency
-    int maxLenth = 0;
-    int maxFrequency = 0;
-    //iterate through frequency table to find the most common length and update those values
-    for (const auto& [lenth, count] : frequency) {
-        if (count > maxFrequency) {
-            maxFrequency = count;
-            maxLenth = lenth;
-        }
+
+
+    std::unordered_map<int, int> freq;
+    for (int len : lengths) {
+        freq[len]++;
     }
-    //returning the length that appeared the most often
-    return maxLenth;
+
+
+    std::priority_queue<std::pair<int, int>> pq;
+    for (const auto& [len, count] : freq) {
+        pq.push({count, len});
+    }
+
+
+    return pq.top().second;
 }
-
-
 
