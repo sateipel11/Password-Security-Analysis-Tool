@@ -1,23 +1,27 @@
-//
-// Created by allietiv on 4/15/2025.
-//
-
 #include "HashMap_Analyzer.h"
 #include <unordered_map>
+using namespace std;
 
-int HashMapAnalyzer::getMostCommonLength(const std::vector<int>& lengths) {
-    std::unordered_map<int, int> freq;
-    for (int len : lengths) {
-        freq[len]++;
+int HashMapAnalyzer::getMostCommonLength(const vector<int>& lengths) {
+
+    //creating a hash table to count frequency; increases count for each element in the length's vector
+    unordered_map<int, int> frequency;
+    for (int lenth : lengths) {
+        frequency[lenth]++;
     }
 
-    int maxLen = 0, maxFreq = 0;
-    for (const auto& [len, count] : freq) {
-        if (count > maxFreq) {
-            maxFreq = count;
-            maxLen = len;
+    //variables to keep track of the length that has the highest frequency
+    int maxLenth = 0;
+    int maxFrequency = 0;
+
+    //iterate through frequency table to find the most common lenght and update those values
+    for (const auto& [lenth, count] : frequency) {
+        if (count > maxFrequency) {
+            maxFrequency = count;
+            maxLenth = lenth;
         }
     }
 
-    return maxLen;
+    //returning the length that appeared the most often
+    return maxLenth;
 }

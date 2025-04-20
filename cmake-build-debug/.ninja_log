@@ -1,9 +1,6 @@
-# ninja log v6
-1	58	1744831485275344720	build.ninja	7f70ee72f9ba7c7d
-2	524	1744752863676717705	CMakeFiles/Rocco_Stephanie_Allie_Project3.dir/PasswordProcessor.cpp.o	f107bc5cc2c366e1
-4	453	1744752922708641277	CMakeFiles/Rocco_Stephanie_Allie_Project3.dir/HashMap_Analyzer.cpp.o	59979336529ae1c
+# ninja log v5
+1	58	1745168515292865732	build.ninja	7f70ee72f9ba7c7d
 5	397	1744753635151149109	CMakeFiles/Project3.dir/Heap_Analyzer.cpp.o	b33577cf6a820c6e
-5	515	1744752922709209030	CMakeFiles/Rocco_Stephanie_Allie_Project3.dir/Heap_Analyzer.cpp.o	fa3de018323799fa
 0	569	1744753578571719589	CMakeFiles/Project3.dir/PasswordProcessor.cpp.o	728762ce3e2f0c8b
 397	505	1744753635543514895	Project3	97662529de452c45
 4	303	1744753612476285105	CMakeFiles/Project3.dir/main.cpp.o	624ce0a591cad33e

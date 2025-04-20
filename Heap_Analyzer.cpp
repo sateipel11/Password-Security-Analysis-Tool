@@ -1,32 +1,29 @@
-//
-// Created by allietiv on 4/15/2025.
-//
 
 #include "Heap_Analyzer.h"
 #include <iostream>
-#include <unordered_map>
+#include <map>
 #include <queue>
+using namespace std;
 
-
-int HeapAnalyzer::getMostCommonLength(const std::vector<int>& lengths) {
+int HeapAnalyzer::getMostCommonLength(const vector<int>& lengths) {
+    //making sure the vector contains values and was not passed empty
     if (lengths.empty()) {
-        std::cerr << "Error: Password lengths vector is empty.\n";
-        return -1; // or throw, depending on your design
+        cerr << "Password lengths vector is empty.\n";
+        return -1;
     }
 
-
-    std::unordered_map<int, int> freq;
-    for (int len : lengths) {
-        freq[len]++;
+    //creating a map to count frequency; increases count for each element in the length's vector
+    map<int, int> frequency;
+    for (int lenth : lengths) {
+        frequency[lenth]++;
     }
 
-
-    std::priority_queue<std::pair<int, int>> pq;
-    for (const auto& [len, count] : freq) {
-        pq.push({count, len});
+    //creating a heap to sort lengths by their frequency (stored in pairs)
+    priority_queue<pair<int, int>> heap;
+    for (const auto& [len, count] : frequency) {
+        heap.push({count, len});
     }
 
-
-    return pq.top().second;
+    //pops the top element's (most frequent element) length
+    return heap.top().second;
 }
-
